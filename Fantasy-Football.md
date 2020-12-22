@@ -1,5 +1,3 @@
-# Fantasy Football
-
 ## Documentation
 
 1. https://github.com/mkreiser/ESPN-Fantasy-Football-API
